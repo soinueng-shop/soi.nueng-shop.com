@@ -1,0 +1,18 @@
+[build]
+  publish = "."
+
+# The page used to live at its original file name; keep old links working.
+[[redirects]]
+  from = "/200%20HP%20compressed%20air.html"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/200%20HP%20compressed%20air"
+  to = "/"
+  status = 301
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
